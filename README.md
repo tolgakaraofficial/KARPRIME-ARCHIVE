@@ -1,6 +1,6 @@
 # ALBIS ARCHITECTURE: 100-VOLUME MASTER CONSTITUTION AND CODE SCHEMA COMPENDIUM
 **Founder:** Tolga Kara (Karprime Technology Academy)  
-**Official Channels:** GitHub (`github.com/tolgakaraofficial`) | Medium (`medium.com/@tolgakaraoffciall`) | YouTube (`YouTube/karprimetechnologyacademy`) | LinkedIn (`linkedin.com/in/tolga-kara-53b953323`)  
+**Official Channels:** GitHub (`github.com/tolgakaraofficial`) | Medium (`medium.com/@tolgakaraoffciall`) | YouTube (`YouTube/karprimetechnologyacademy`) | LinkedIn (`linkedin.com/in/tolgakaraofficial`)  
 **Horizon:** 1,000-Year *Sui Generis* Digital Civilization and Post-Quantum Sovereign Core
 
 ---------
@@ -99,3 +99,8 @@ Article 98.1 (Generational Knowledge Preservation): The complete 100-volume spec
 Article 100.1 (The 1,000-Year Sovereign Seal): Ratified under the foundational architecture of Tolga Kara (Karprime Technology Academy), establishing the ALBIS & Cerebro Protocol as an autonomous, self-defending, sui generis digital civilization.
 ---
 *Sealed and ratified by Tolga Kara on behalf of Karprime Technology Academy.*
+
+
+
+
+
