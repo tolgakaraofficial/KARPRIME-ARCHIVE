@@ -1,0 +1,39 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007 (AGPL-3.0)
+& KARPRIME ARCHIVAL INTEGRITY ADDENDUM
+
+Licensor / Author: Tolga Kara — Founder of Karprime Technology Academy
+Repository Scope: KARPRIME-ARCHIVE (100-Volume Architectural Specification, Video Curriculum & Technical Documentation)
+Effective Date: 2026-12-04
+
+1. Open Educational & Research Access (AGPL-3.0):
+All educational materials, architectural summaries, video curriculum references, and technical documentation in this repository are licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). Anyone may study, reference, and cite these materials for non-commercial academic, educational, and research purposes, provided full attribution is given to Tolga Kara and Karprime Technology Academy.
+
+2. Prohibition of Proprietary Re-Packaging & Misattribution:
+No party may repackage, rebrand, monetize, or incorporate these 100-volume specifications, visual presentations, or architectural frameworks into any closed-source, proprietary, or commercial training/software product without explicit written authorization from Tolga Kara. Any derivative work or networked implementation referencing this architecture must remain open and transparent under AGPL-3.0 terms.
+
+3. Sublayer & Rolling Archival Scope (Forward Inclusion):
+All sublayers, additional volumes, multimedia presentations, constitutional charters, diagrams, and technical summaries added, committed, or linked to this repository or its sublayers on or after 2026-12-04 are automatically governed by and subject to all terms, attribution rules, and protections of this License without requiring separate per-file notices.
+
+4. Authorship & Priority Record:
+This archive serves as the public timestamped record of the 100-volume Karprime Technology Academy curriculum and the foundational architectural concepts of the DigiGuard, Cerebro, ALBIS, and Ghost ID ecosystem created by Tolga Kara.
+
+# KARPRIME-ARCHIVE — 100-Volume Master Curriculum & Architectural Codex
+
+> **Official License & Archival Protection Notice:**  
+> This repository is governed by **AGPL-3.0 & the Karprime Archival Integrity Addendum** (see [`LICENSE`](./LICENSE)).  
+> All 100-volume specifications, video presentation materials, architectural summaries, and any sublayers or data added on or after **December 4, 2026** are protected under rolling archival inclusion. Authorship and priority belong to **Tolga Kara** (**Karprime Technology Academy**).
+
+---
+
+### Architectural Overview & Purpose of This Archive
+
+While the core execution engines reside in their respective repositories (`DIGIGUARD-CEREBRO`, `ALBIS-CORE`, `CEREBRO-GHOST-ID`, `CERTIFICATION`), **this archive holds the complete 100-volume theoretical, mathematical, and educational backbone** of the ecosystem:
+
+* **100-Volume Video Curriculum:** Full structured video presentations published via [Karprime Technology Academy](https://www.youtube.com/@karprimetechnologyacademy).
+* **Foundational Volume Summaries:** Detailed architectural abstracts covering post-quantum cryptography (ML-KEM / ML-DSA), zero-knowledge proofs (ZKP), zero-archive cyclic state continuity, dynamic architectural mutation, and autonomous defense.
+* **Sublayer & Rolling Coverage:** Every volume, diagram, and sublayer summary documented below—and all future additions—falls directly under the unified protection of the root `LICENSE`.
+
+*(Scroll down to explore the complete 100-volume architectural breakdown and functional summaries.)*
+
+---
