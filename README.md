@@ -100,6 +100,26 @@ Article 100.1 (The 1,000-Year Sovereign Seal): Ratified under the foundational a
 ---
 *Sealed and ratified by Tolga Kara on behalf of Karprime Technology Academy.*
 
+# KARPRIME-ARCHIVE — 100-Volume Master Curriculum & Architectural Codex
+
+> **Official License & Archival Protection Notice:**  
+> This repository is governed by **AGPL-3.0 & the Karprime Archival Integrity Addendum** (see [`LICENSE`](./LICENSE)).  
+> All 100-volume specifications, video presentation materials, architectural summaries, and any sublayers or data added on or after **December 4, 2026** are protected under rolling archival inclusion. Authorship and priority belong to **Tolga Kara** (**Karprime Technology Academy**).
+
+---
+
+### Architectural Overview & Purpose of This Archive
+
+While the core execution engines reside in their respective repositories (`DIGIGUARD-CEREBRO`, `ALBIS-CORE`, `CEREBRO-GHOST-ID`, `CERTIFICATION`), **this archive holds the complete 100-volume theoretical, mathematical, and educational backbone** of the ecosystem:
+
+* **100-Volume Video Curriculum:** Full structured video presentations published via [Karprime Technology Academy](https://www.youtube.com/@karprimetechnologyacademy).
+* **Foundational Volume Summaries:** Detailed architectural abstracts covering post-quantum cryptography (ML-KEM / ML-DSA), zero-knowledge proofs (ZKP), zero-archive cyclic state continuity, dynamic architectural mutation, and autonomous defense.
+* **Sublayer & Rolling Coverage:** Every volume, diagram, and sublayer summary documented below—and all future additions—falls directly under the unified protection of the root `LICENSE`.
+
+*(Scroll down to explore the complete 100-volume architectural breakdown and functional summaries.)*
+
+---
+
 
 
 
